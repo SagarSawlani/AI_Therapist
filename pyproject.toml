@@ -6,6 +6,11 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "fastapi>=0.121.3",
+    "groq>=0.36.0",
+    "langchain>=1.1.0",
+    "langchain-groq>=1.1.0",
+    "langchain-openai>=1.1.0",
+    "langgraph>=1.0.4",
     "ollama>=0.6.1",
     "pydantic>=2.12.4",
     "requests>=2.32.5",
